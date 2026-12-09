@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAPEXE — Social media, design, video, web, e-commerce and ads on one monthly plan</title>
+  <meta name="description" content="HAPEXE runs your social media, branding, video editing, website, online store and paid ads. One senior team on a monthly plan from $1,490, no contract." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    /* 1) Theme: saved choice, otherwise the visitor's system setting — set before paint so there is no flash.
+       2) Animations switch on only when JavaScript runs; if main.js fails, the page stays fully visible. */
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem('hapexe-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.classList.add('js');
+      setTimeout(function () { if (!window.__siteReady) d.classList.remove('js'); }, 3000);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- UI icon set -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 5h14v10H3zM3 5l7 6 7-6"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="9" r="5.5"/><path d="m13.5 13.5 3.5 3.5"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="3.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M16.5 12.5A7 7 0 0 1 7.5 3.5a7 7 0 1 0 9 9z"/></g></symbol>
+    <symbol id="i-social" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8.5 10.5h7" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-brand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 6.5 6.5L14 19h-4L5.5 9.5z"/><circle cx="12" cy="11" r="1.8"/><path d="M10 19v2h4v-2"/></g></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m10 9 5 3-5 3z"/></g></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4M9.5 9 8 10.5 9.5 12M14.5 9l1.5 1.5-1.5 1.5"/></g></symbol>
+    <symbol id="i-shop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-ads" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 5-5 4 4 7-8"/><path d="M15 8h5v5"/></g></symbol>
+  </svg>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="HAPEXE home">
+        <span class="logo__mark"><img src="assets/img/logo-mark.png" alt="" /></span>
+        <span class="logo__word">HAPEXE</span>
+      </a>
+      <nav class="header__nav" aria-label="Main">
+        <a href="#studio">Studio</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header__actions">
+        <button class="kbd-hint" id="openPalette" type="button" aria-label="Open the request bar">
+          <span>Request</span><kbd class="kbd" data-mod>Ctrl</kbd><kbd class="kbd">K</kbd>
+        </button>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+          <svg class="ic ic--moon"><use href="#i-moon"/></svg>
+          <svg class="ic ic--sun"><use href="#i-sun"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--primary btn--sm header__cta">Book a call</a>
+        <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="#studio">Studio</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn btn--primary">Book a call</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <h1 class="hero__title">Social media, design, video, web, e&#8209;commerce and ads. One team, one monthly plan.</h1>
+          <p class="hero__sub">HAPEXE replaces the agency, the freelancers and the extra hires. A senior team runs your content, brand, website, online store and paid campaigns — from $1,490 a month, with no contract.</p>
+          <div class="hero__ctas">
+            <a href="#pricing" class="btn btn--primary btn--lg">See plans and pricing <svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a href="#studio" class="btn btn--secondary btn--lg">See how requests work</a>
+          </div>
+          <ul class="hero__facts">
+            <li><svg class="ic ic--accent"><use href="#i-check"/></svg>Most requests delivered in 2–3 working days</li>
+            <li><svg class="ic ic--accent"><use href="#i-check"/></svg>Pause or cancel any month</li>
+            <li><svg class="ic ic--accent"><use href="#i-check"/></svg>You own every file and account</li>
+          </ul>
+        </div>
+        <!-- Moving gallery: two rows scrolling right to left. Each row holds its set twice for a seamless loop. -->
+        <div class="hero__gallery reveal" aria-label="Examples of our work">
+          <div class="gallery__row">
+            <div class="gallery__track">
+              <div class="gallery__set">
+                <img src="assets/img/brand-pantone.jpg" alt="Brand colour selection" />
+                <img src="assets/img/video-shoot.jpg" alt="Outdoor video shoot" />
+                <img src="assets/img/web-design.jpg" alt="Website design on a monitor" />
+                <img src="assets/img/social-like.jpg" alt="Social media engagement" />
+                <img src="assets/img/shop-bags.jpg" alt="E-commerce packaging" />
+                <img src="assets/img/brand-swatches.jpg" alt="Brand colour swatches" />
+              </div>
+              <div class="gallery__set" aria-hidden="true">
+                <img src="assets/img/brand-pantone.jpg" alt="" />
+                <img src="assets/img/video-shoot.jpg" alt="" />
+                <img src="assets/img/web-design.jpg" alt="" />
+                <img src="assets/img/social-like.jpg" alt="" />
+                <img src="assets/img/shop-bags.jpg" alt="" />
+                <img src="assets/img/brand-swatches.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="gallery__row gallery__row--2">
+            <div class="gallery__track">
+              <div class="gallery__set">
+                <img src="assets/img/video-timeline.jpg" alt="Video editing timeline" />
+                <img src="assets/img/web-wireframe.jpg" alt="Website wireframe on a tablet" />
+                <img src="assets/img/ads-laptop.jpg" alt="Advertising results dashboard" />
+                <img src="assets/img/brand-sketch.jpg" alt="Layout sketching" />
+                <img src="assets/img/shop-open.jpg" alt="Retail shop sign" />
+                <img src="assets/img/video-suite.jpg" alt="Video editing suite" />
+              </div>
+              <div class="gallery__set" aria-hidden="true">
+                <img src="assets/img/video-timeline.jpg" alt="" />
+                <img src="assets/img/web-wireframe.jpg" alt="" />
+                <img src="assets/img/ads-laptop.jpg" alt="" />
+                <img src="assets/img/brand-sketch.jpg" alt="" />
+                <img src="assets/img/shop-open.jpg" alt="" />
+                <img src="assets/img/video-suite.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STUDIO REQUEST BAR (interactive) ========== -->
+    <section class="section studio" id="studio">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2 class="h2">Request anything in seconds</h2>
+          <p class="section-head__text">Every client gets HAPEXE Studio. Type what you need, press <kbd class="kbd">Enter</kbd>, and it lands on the team's board. Try it below.</p>
+        </div>
+
+        <div class="palette-stage" id="paletteStage">
+          <div class="palette window" id="palette">
+            <div class="palette__search">
+              <svg class="ic"><use href="#i-search"/></svg>
+              <input id="paletteInput" type="text" placeholder="Request anything…" autocomplete="off" aria-label="Search requests" aria-controls="paletteList" />
+              <kbd class="kbd">Esc</kbd>
+            </div>
+            <div class="palette__body">
+              <p class="palette__group">Popular requests</p>
+              <ul class="palette__list" id="paletteList" role="listbox" aria-label="Requests">
+                <li class="palette__item is-active" role="option" aria-selected="true"><span class="palette__icon"><svg><use href="#i-social"/></svg></span><span class="palette__title">Create an Instagram carousel</span><span class="palette__cat">Social media</span><span class="palette__type">2 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-social"/></svg></span><span class="palette__title">Schedule next week's posts</span><span class="palette__cat">Social media</span><span class="palette__type">1 day</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-brand"/></svg></span><span class="palette__title">Design a new logo</span><span class="palette__cat">Branding</span><span class="palette__type">5 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-brand"/></svg></span><span class="palette__title">Update brand guidelines</span><span class="palette__cat">Branding</span><span class="palette__type">3 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-video"/></svg></span><span class="palette__title">Edit a 30-second reel</span><span class="palette__cat">Video</span><span class="palette__type">2 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-video"/></svg></span><span class="palette__title">Add captions to a YouTube video</span><span class="palette__cat">Video</span><span class="palette__type">1 day</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-web"/></svg></span><span class="palette__title">Build a campaign landing page</span><span class="palette__cat">Website</span><span class="palette__type">3 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-web"/></svg></span><span class="palette__title">Improve website loading speed</span><span class="palette__cat">Website</span><span class="palette__type">2 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-shop"/></svg></span><span class="palette__title">Add new products to the store</span><span class="palette__cat">E-commerce</span><span class="palette__type">1 day</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-shop"/></svg></span><span class="palette__title">Set up abandoned-cart emails</span><span class="palette__cat">E-commerce</span><span class="palette__type">2 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-ads"/></svg></span><span class="palette__title">Launch a Meta ad campaign</span><span class="palette__cat">Advertising</span><span class="palette__type">3 days</span></li>
+                <li class="palette__item" role="option" aria-selected="false"><span class="palette__icon"><svg><use href="#i-ads"/></svg></span><span class="palette__title">Send this month's ad report</span><span class="palette__cat">Advertising</span><span class="palette__type">1 day</span></li>
+              </ul>
+              <p class="palette__empty" id="paletteEmpty" hidden>No match — press <kbd class="kbd">Enter</kbd> to send it as a custom request.</p>
+            </div>
+            <div class="palette__foot">
+              <span class="palette__brand"><span class="logo__mark logo__mark--sm"><img src="assets/img/logo-mark.png" alt="" /></span><span id="paletteStatus">HAPEXE Studio</span></span>
+              <span class="palette__actions">Create request <kbd class="kbd">Enter</kbd><i class="palette__sep"></i>Move <kbd class="kbd">&uarr;</kbd><kbd class="kbd">&darr;</kbd></span>
+            </div>
+          </div>
+        </div>
+
+        <ul class="studio__facts">
+          <li><strong>Unlimited requests</strong><span>Add as many as you like; we work through them by priority.</span></li>
+          <li><strong>2–3 working days</strong><span>Typical delivery time for most requests.</span></li>
+          <li><strong>One shared board</strong><span>See every request's status without chasing anyone.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES (bento) ========== -->
+    <section class="section section--tint" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Six services, one team, one invoice</h2>
+          <p class="section-head__text">Use one service or all six. Every plan includes strategy, revisions and a dedicated account lead.</p>
+        </div>
+
+        <div class="bento">
+          <article class="tile tile--wide window reveal">
+            <div class="tile__body">
+              <span class="tile__icon"><svg><use href="#i-social"/></svg></span>
+              <h3>Social media management</h3>
+              <p>We plan, create, post and reply. Each month starts with a content calendar you approve.</p>
+              <ul class="ticks"><li>Content calendar and strategy</li><li>Posts, carousels and stories</li><li>Community management</li></ul>
+              <p class="tile__price">From <strong>$900</strong> / month</p>
+            </div>
+            <div class="tile__media"><img src="assets/img/social-apps.jpg" alt="Social media apps on a phone" loading="lazy" /></div>
+          </article>
+
+          <article class="tile window reveal">
+            <div class="tile__body">
+              <span class="tile__icon"><svg><use href="#i-brand"/></svg></span>
+              <h3>Graphic design and branding</h3>
+              <p>Logos, identities and every asset that follows.</p>
+              <ul class="ticks"><li>Logo and visual identity</li><li>Brand guidelines</li><li>Packaging and print</li></ul>
+              <p class="tile__price">From <strong>$800</strong> / month</p>
+            </div>
+          </article>
+
+          <article class="tile window reveal">
+            <div class="tile__body">
+              <span class="tile__icon"><svg><use href="#i-video"/></svg></span>
+              <h3>Video editing</h3>
+              <p>Short-form, long-form and ad cut-downs, captioned and ready to post.</p>
+              <ul class="ticks"><li>Reels, TikToks and Shorts</li><li>YouTube long-form</li><li>48-hour short-form turnaround</li></ul>
+              <p class="tile__price">From <strong>$1,100</strong> / month</p>
+            </div>
+          </article>
+
+          <article class="tile tile--wide window reveal">
+            <div class="tile__body">
+              <span class="tile__icon"><svg><use href="#i-web"/></svg></span>
+              <h3>Website development</h3>
+              <p>Fast websites built to generate enquiries — designed, built and maintained every month.</p>
+              <ul class="ticks"><li>UX and UI design</li><li>Webflow, WordPress or custom build</li><li>Speed, SEO and hosting</li></ul>
+              <p class="tile__price">From <strong>$1,500</strong> / month</p>
+            </div>
+            <div class="tile__media"><img src="assets/img/web-code.jpg" alt="Code on a laptop screen" loading="lazy" /></div>
+          </article>
+
+          <article class="tile tile--half window reveal">
+            <div class="tile__body">
+              <span class="tile__icon"><svg><use href="#i-shop"/></svg></span>
+              <h3>E-commerce setup</h3>
+              <p>Store, payments, shipping and email flows — then ongoing conversion testing.</p>
+              <ul class="ticks"><li>Shopify and WooCommerce</li><li>Abandoned-cart emails</li><li>Conversion testing</li></ul>
+              <p class="tile__price">From <strong>$1,300</strong> / month</p>
+            </div>
+          </article>
+
+          <article class="tile tile--half window reveal">
+            <div class="tile__body">
+              <span class="tile__icon"><svg><use href="#i-ads"/></svg></span>
+              <h3>Digital advertising</h3>
+              <p>Campaigns run by the team that makes the creative, with every dollar reported.</p>
+              <ul class="ticks"><li>Meta, Google and TikTok ads</li><li>Creative and copy testing</li><li>Live performance dashboard</li></ul>
+              <p class="tile__price">From <strong>$1,000</strong> / month</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section" id="how">
+      <div class="container how__grid">
+        <div>
+          <h2 class="h2">Track every request on one board</h2>
+          <p class="lead">Requests move from queued to delivered while you watch. Your account lead keeps priorities in order.</p>
+          <ol class="steps" id="steps">
+            <li class="step is-active">
+              <span class="step__n">1</span>
+              <div><h3>Choose a plan</h3><p>Your account lead and board are set up within one working day.</p></div>
+            </li>
+            <li class="step">
+              <span class="step__n">2</span>
+              <div><h3>Add requests</h3><p>Add as many as you like from the request bar. We work through them by priority.</p></div>
+            </li>
+            <li class="step">
+              <span class="step__n">3</span>
+              <div><h3>Review and approve</h3><p>Most requests arrive in 2–3 working days. Ask for revisions until it's right.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="board window" id="board" aria-label="Example request board">
+          <div class="board__top">
+            <div>
+              <small>Northwind Coffee · Growth plan</small>
+              <strong>Requests</strong>
+            </div>
+            <span class="board__new">New request <kbd class="kbd" data-mod>Ctrl</kbd><kbd class="kbd">K</kbd></span>
+          </div>
+          <div class="cols" id="cols">
+            <div class="col" data-col="0"><h4>Queued <b>2</b></h4><div class="col__list"></div></div>
+            <div class="col" data-col="1"><h4>In progress <b>2</b></h4><div class="col__list"></div></div>
+            <div class="col" data-col="2"><h4>Delivered <b>2</b></h4><div class="col__list"></div></div>
+          </div>
+          <p class="board__status"><svg class="ic ic--accent"><use href="#i-check"/></svg><span id="toastText">Average turnaround: 2.4 working days</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WORK ========== -->
+    <section class="work" id="work">
+      <div class="work__sticky">
+        <div class="container work__head">
+          <div>
+            <h2 class="h2">Selected work</h2>
+            <p class="section-head__text">A sample of recent projects across our six services.</p>
+          </div>
+          <div class="work__progress" aria-hidden="true"><span id="workProgress"></span></div>
+        </div>
+        <div class="work__track" id="workTrack">
+          <article class="case">
+            <div class="case__img"><img src="assets/img/brand-adobe.jpg" alt="Brand identity design work" loading="lazy" /></div>
+            <p class="case__meta"><span>Northwind Coffee</span><span>Rebrand and social</span></p>
+            <h3>Instagram reach up 418% in six months</h3>
+          </article>
+          <article class="case">
+            <div class="case__img"><img src="assets/img/shop-bags.jpg" alt="Shopping bags for an online store launch" loading="lazy" /></div>
+            <p class="case__meta"><span>Lumen Skincare</span><span>Shopify store</span></p>
+            <h3>Conversion rate up 3.2× after the store rebuild</h3>
+          </article>
+          <article class="case">
+            <div class="case__img"><img src="assets/img/ads-laptop.jpg" alt="Advertising results on a laptop" loading="lazy" /></div>
+            <p class="case__meta"><span>Vertex Fitness</span><span>Paid advertising</span></p>
+            <h3>5.8× return on ad spend across Meta and Google</h3>
+          </article>
+          <article class="case">
+            <div class="case__img"><img src="assets/img/video-suite.jpg" alt="Video editing suite" loading="lazy" /></div>
+            <p class="case__meta"><span>Atlas Outdoors</span><span>Video campaign</span></p>
+            <h3>2.4 million organic views on a 12-video series</h3>
+          </article>
+          <article class="case">
+            <div class="case__img"><img src="assets/img/web-wireframe.jpg" alt="Website wireframe on a tablet" loading="lazy" /></div>
+            <p class="case__meta"><span>Kinfolk Studio</span><span>Website</span></p>
+            <h3>61% more enquiries in the first 60 days</h3>
+          </article>
+          <article class="case">
+            <div class="case__img"><img src="assets/img/social-phone.jpg" alt="Phone showing social media apps" loading="lazy" /></div>
+            <p class="case__meta"><span>Bloom &amp; Co</span><span>Social media</span></p>
+            <h3>120,000 new followers across three platforms</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FIGURES ========== -->
+    <section class="figures">
+      <div class="container figures__grid">
+        <div class="figure"><span class="figure__n">180+</span><span class="figure__l">Brands on a monthly plan</span></div>
+        <div class="figure"><span class="figure__n">12,400+</span><span class="figure__l">Requests delivered</span></div>
+        <div class="figure"><span class="figure__n">14</span><span class="figure__l">Countries served</span></div>
+        <div class="figure"><span class="figure__n">97%</span><span class="figure__l">Clients who stay past three months</span></div>
+      </div>
+    </section>
+
+    <!-- ========== TEAM ========== -->
+    <section class="section">
+      <div class="container team__grid">
+        <div class="team__imgs reveal">
+          <img class="team__a" src="assets/img/team-board.jpg" alt="Team planning a campaign on a whiteboard" />
+          <img class="team__b" src="assets/img/team-focus.jpg" alt="Designers reviewing work together" />
+        </div>
+        <div class="team__copy reveal">
+          <h2 class="h2">A senior team of 24 designers, editors, developers and media buyers</h2>
+          <p class="lead">Every account is led by a strategist with at least eight years of experience. Behind them is the full team, so you never depend on one person's availability.</p>
+          <ul class="ticks ticks--2">
+            <li>Dedicated account lead</li>
+            <li>Shared Slack channel</li>
+            <li>Weekly progress update</li>
+            <li>100% ownership of all files</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section class="section section--tint" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="h2">Plans and pricing</h2>
+            <p class="section-head__text">Flat monthly pricing. No contract — pause or cancel any month.</p>
+          </div>
+          <div class="billing" id="billing" role="group" aria-label="Billing period">
+            <button class="is-on" data-period="monthly" aria-pressed="true">Monthly</button>
+            <button data-period="quarterly" aria-pressed="false">Quarterly <span class="billing__note">save 15%</span></button>
+          </div>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <div class="plan__intro">
+              <h3>Starter</h3>
+              <p>For founders who need a consistent, professional presence.</p>
+            </div>
+            <div class="plan__price"><span class="amt" data-monthly="1490" data-quarterly="1267">$1,490</span><span class="per">per month</span></div>
+            <ul class="ticks plan__list">
+              <li>Social media on 2 platforms</li>
+              <li>12 posts and 8 stories a month</li>
+              <li>1 design request at a time</li>
+              <li>2 short-form videos a month</li>
+              <li>Monthly report</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary">Choose Starter</a>
+          </article>
+
+          <article class="plan plan--featured window">
+            <div class="plan__intro">
+              <p class="plan__label">Recommended</p>
+              <h3>Growth</h3>
+              <p>For growing brands ready to run every channel properly.</p>
+            </div>
+            <div class="plan__price"><span class="amt" data-monthly="3490" data-quarterly="2967">$3,490</span><span class="per">per month</span></div>
+            <ul class="ticks plan__list">
+              <li>Everything in Starter</li>
+              <li>Social on 4 platforms, with community management</li>
+              <li>2 design requests at a time</li>
+              <li>8 edited videos a month</li>
+              <li>Ads managed up to $15k monthly spend</li>
+              <li>1 landing page a month</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Choose Growth</a>
+          </article>
+
+          <article class="plan">
+            <div class="plan__intro">
+              <h3>Scale</h3>
+              <p>A full creative and marketing department.</p>
+            </div>
+            <div class="plan__price"><span class="amt" data-monthly="6990" data-quarterly="5942">$6,990</span><span class="per">per month</span></div>
+            <ul class="ticks plan__list">
+              <li>Everything in Growth</li>
+              <li>3 requests at a time, unlimited total</li>
+              <li>Full website or online store build</li>
+              <li>20 edited videos a month</li>
+              <li>Ads managed up to $60k monthly spend</li>
+              <li>Dedicated strategist</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary">Choose Scale</a>
+          </article>
+        </div>
+
+        <div class="builder window" id="builder">
+          <div class="builder__left">
+            <h3>Need only some services? Build a custom plan.</h3>
+            <p>Select the services you need. Two services save 5%, three or four save 10%, five or more save 15%.</p>
+            <div class="chips" id="chips">
+              <button class="chip" data-price="900" aria-pressed="false">Social media</button>
+              <button class="chip" data-price="800" aria-pressed="false">Design and branding</button>
+              <button class="chip" data-price="1100" aria-pressed="false">Video editing</button>
+              <button class="chip" data-price="1500" aria-pressed="false">Website</button>
+              <button class="chip" data-price="1300" aria-pressed="false">E-commerce</button>
+              <button class="chip" data-price="1000" aria-pressed="false">Advertising</button>
+            </div>
+          </div>
+          <div class="builder__right">
+            <span class="builder__label">Estimated monthly price</span>
+            <div class="builder__total">$<span id="buildTotal">0</span></div>
+            <span class="builder__saving" id="buildSaving">Select at least one service</span>
+            <a href="#contact" class="btn btn--primary">Request this plan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section" id="faq">
+      <div class="container faq__grid">
+        <div>
+          <h2 class="h2">Frequently asked questions</h2>
+          <p class="lead">Can't find your answer? <a class="link" href="#contact">Book a 15-minute call</a>.</p>
+        </div>
+        <div class="acc" id="faqAcc">
+          <div class="acc__item">
+            <button class="acc__q" aria-expanded="false">How quickly are requests delivered?<span aria-hidden="true"></span></button>
+            <div class="acc__a"><p>Most requests are delivered in 2–3 working days. Larger projects, such as a full website or online store, are split into weekly milestones so you can see progress throughout.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" aria-expanded="false">Is there a contract or minimum term?<span aria-hidden="true"></span></button>
+            <div class="acc__a"><p>No. Plans are month to month. You can pause or cancel at any time. Quarterly billing is optional and saves 15%.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" aria-expanded="false">Is advertising spend included?<span aria-hidden="true"></span></button>
+            <div class="acc__a"><p>No. The plan covers strategy, creative and campaign management. Your ad budget is paid directly to Meta, Google or TikTok, so you keep ownership of the accounts and data.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" aria-expanded="false">Who owns the work?<span aria-hidden="true"></span></button>
+            <div class="acc__a"><p>You do. All files, source files, code and accounts belong to you from the moment they are delivered.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" aria-expanded="false">What if I'm not happy with a design?<span aria-hidden="true"></span></button>
+            <div class="acc__a"><p>Revisions are included on every plan. We keep refining until the work is approved.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__q" aria-expanded="false">Do you work with clients outside the US?<span aria-hidden="true"></span></button>
+            <div class="acc__a"><p>Yes. We work with clients in 14 countries and cover US, European and Asia-Pacific working hours.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section section--tint" id="contact">
+      <div class="container contact__grid">
+        <div>
+          <h2 class="h2">Tell us what you need</h2>
+          <p class="lead">Share a few details and we'll reply within one working day with a recommended plan, a price and a start date.</p>
+          <a class="contact__mail" href="mailto:hello@hapexe.com"><svg class="ic"><use href="#i-mail"/></svg>hello@hapexe.com</a>
+          <p class="contact__hours">Monday to Friday, 9am–6pm</p>
+        </div>
+
+        <form class="form window" id="contactForm" novalidate>
+          <div id="formFields">
+            <div class="form__row">
+              <label class="field"><span>Name</span><input id="fName" name="name" type="text" autocomplete="name" required /></label>
+              <label class="field"><span>Work email</span><input id="fEmail" name="email" type="email" autocomplete="email" required /></label>
+            </div>
+            <label class="field"><span>Company</span><input id="fCompany" name="company" type="text" autocomplete="organization" /></label>
+            <p class="form__label">Services you're interested in</p>
+            <div class="chips" id="formChips">
+              <button type="button" class="chip" aria-pressed="false">Social media</button>
+              <button type="button" class="chip" aria-pressed="false">Branding</button>
+              <button type="button" class="chip" aria-pressed="false">Video</button>
+              <button type="button" class="chip" aria-pressed="false">Website</button>
+              <button type="button" class="chip" aria-pressed="false">E-commerce</button>
+              <button type="button" class="chip" aria-pressed="false">Advertising</button>
+            </div>
+            <label class="form__label" for="fBudget">Monthly budget: <output id="budgetOut">$3,500</output></label>
+            <input class="range" type="range" id="fBudget" min="1000" max="15000" step="500" value="3500" />
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Send enquiry</button>
+            <p class="form__error" id="formError" role="alert"></p>
+          </div>
+          <div class="form__done" id="formDone" hidden>
+            <span class="form__done-icon"><svg class="ic"><use href="#i-check"/></svg></span>
+            <h3>Thank you — we've received your enquiry</h3>
+            <p>Your account lead will reply within one working day.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="logo" aria-label="HAPEXE home">
+          <span class="logo__mark"><img src="assets/img/logo-mark.png" alt="" /></span>
+          <span class="logo__word">HAPEXE</span>
+        </a>
+        <p>Social media, design, video, web, e-commerce and advertising on one monthly plan.</p>
+      </div>
+      <div class="footer__cols">
+        <div><h4>Services</h4><a href="#services">Social media</a><a href="#services">Design and branding</a><a href="#services">Video editing</a><a href="#services">Websites</a><a href="#services">E-commerce</a><a href="#services">Advertising</a></div>
+        <div><h4>Company</h4><a href="#studio">Studio</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+        <div><h4>Follow</h4><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">TikTok</a><a href="#">Behance</a></div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> HAPEXE. All rights reserved.</span>
+      <span><a href="#">Privacy policy</a> · <a href="#">Terms</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
