@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juditho16.github.io/hapexe/sitemap.xml

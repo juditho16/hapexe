@@ -1,0 +1,15 @@
+{
+  "name": "hapexe-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "The HAPEXE marketing website: a static site generated from the content in src/.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs",
+    "images": "python tools/optimize-images.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
